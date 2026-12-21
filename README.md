@@ -13,7 +13,7 @@ so we not droning? Watch the demo [here](https://youtu.be/uXdHUrfGkAs)
 - Two web server instances running on the ESP32
 - LiPo powered, no tether
 - 3D-printed cylindrical shell modelled on the in-game drone (CAD complete)
-- 
+  
 ## Hardware
  
 | Part | Purpose |
