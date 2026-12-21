@@ -26,8 +26,8 @@
 
 // ===================== WiFi credentials =====================
 // Edit these two lines for your network.
-const char *WIFI_SSID = "sheu";
-const char *WIFI_PASSWORD = "danielsheu2008";
+const char *WIFI_SSID = "...";
+const char *WIFI_PASSWORD = "...";
 
 // ===================== Camera pin map (AI-Thinker) =====================
 #define PWDN_GPIO_NUM     32
